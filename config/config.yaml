@@ -1,0 +1,25 @@
+# Serverless Orchestrator Configuration
+
+app:
+  name: "Serverless Orchestrator"
+  version: "2.0.0"
+  debug: false
+
+features:
+  - Lambda orchestration
+  - Step Functions
+  - Monitoring
+
+tech_stack:
+  - AWS Lambda
+  - Step Functions
+  - Boto3
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"
